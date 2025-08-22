@@ -1,0 +1,9 @@
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\bin\Debug\Send an Email Plugin.dll
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\bin\Debug\Send an Email Plugin.pdb
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\obj\Debug\Send an Email Plugin.csproj.AssemblyReference.cache
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\obj\Debug\Send an Email Plugin.csproj.CoreCompileInputs.cache
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\obj\Debug\Send an Email Plugin.csproj.CopyComplete
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\obj\Debug\Send an Email Plugin.dll
+C:\Plugins\Send an Email Plugin\Send an Email Plugin\obj\Debug\Send an Email Plugin.pdb

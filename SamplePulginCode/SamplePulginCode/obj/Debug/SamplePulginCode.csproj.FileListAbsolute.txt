@@ -1,0 +1,9 @@
+C:\Plugins\SamplePulginCode\SamplePulginCode\bin\Debug\a.dll
+C:\Plugins\SamplePulginCode\SamplePulginCode\bin\Debug\a.pdb
+C:\Plugins\SamplePulginCode\SamplePulginCode\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Plugins\SamplePulginCode\SamplePulginCode\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Plugins\SamplePulginCode\SamplePulginCode\obj\Debug\SamplePulginCode.csproj.AssemblyReference.cache
+C:\Plugins\SamplePulginCode\SamplePulginCode\obj\Debug\SamplePulginCode.csproj.CoreCompileInputs.cache
+C:\Plugins\SamplePulginCode\SamplePulginCode\obj\Debug\SamplePulginCode.csproj.CopyComplete
+C:\Plugins\SamplePulginCode\SamplePulginCode\obj\Debug\a.dll
+C:\Plugins\SamplePulginCode\SamplePulginCode\obj\Debug\a.pdb
